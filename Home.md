@@ -1,4 +1,4 @@
-# Hlavní upozornění - prosím, nehodnoťte dle GitHub pages, ale podle zip souboru zde. Ten na LiveServeru VS Code funguje bezchybně.
+# Hlavní upozornění - prosím, nehodnoťte dle GitHub pages, ale podle zip souboru, jenž lze naleznout v tomto repu. Zazipovaný projekt funguje na LiveServeru ve VS Code bezchybně. GitHub pages mají záseky.
 
 # BeerRunner
 
