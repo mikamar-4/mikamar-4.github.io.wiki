@@ -2,11 +2,18 @@
 
 ## Úvodem
 Vítám vás na wiki své semestrální práce předmětu KAJ. Je jí Single Page Aplikace - hra BeerRunner. V ní má hráč úkol nejtěžší - odolat nabídkám přátel na "ještě jedno orosený" a "barevný zázrak do druhé nohy na cestu". Cílem je vydat se na cestu a mířit domů. Překonáte nástrahy páteční noci?
+![image](https://github.com/user-attachments/assets/59b600aa-d03f-4e9e-9e1f-76ffdfcafe3c)
+
 
 Hlavní upozornění - Repo obsahuje složky pro prohlédnutí stránky na [https://mikamar-4.github.io/](https://mikamar-4.github.io/) i zazipovaný projekt pro lokální otevření na LiveServeru ve VS Code.
 
 ### Hra
 Nepřihlášený uživatel může prohlížet login page, stránku s tabulkou výsledků a stránku s popisem ovládání. Pro hru je nutné se přihlásit. Přihlášení dubluje i jako registrace (jméno i heslo musí mít min 3 znaky, jméno navíc max 20 znaků). Pokud chcete vyzkoušet režim editace tabulky výsledků (mazat záznamy), je třeba přihlásit se administrátorským účtem (jm.: admin, h: admin).
+![image](https://github.com/user-attachments/assets/da924501-5704-4397-8769-2802571a6f74)
+
+
+![image](https://github.com/user-attachments/assets/c9000f84-b3dd-479f-8895-fbce2eb548a3)
+
 
 Hra samotná se ovládá pomocí mezerníku (skok). Dále je možné využít klávesy ESC/P ( = pauza ve hře), M ( = toggle na hudbu ), R ( = restart hry ). Další ovládání aplikace je skrze menu a tlačítka (některá dublují funkci kláves - button Hudba = M, Restart = R).
 
