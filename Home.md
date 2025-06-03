@@ -1,7 +1,7 @@
 # BeerRunner
 
 ## Úvodem
-Vítám vás na wiki své semestrální práce předmětu KAJ. Je jí Single Page Aplikace - hra BeerRunner. V ní má hráč úkol nejtěžší - odolat nabídkám přátel na "ještě jedno orosený" a "barevný zázrak do druhé nohy na cestu". Cílem je vydat se na cestu domů a vyhnout se všem pivsonům, zeleným i jiným dobrotám ve sklenici. Překonáte nástrahy páteční noci?
+Vítám vás na wiki své semestrální práce předmětu KAJ. Je jí Single Page Aplikace - hra BeerRunner. V ní má hráč úkol nejtěžší - odolat nabídkám přátel na "ještě jedno orosený" a "do druhé nohy na cestu". Cílem je vydat se na cestu domů a vyhnout se všem pivsonům, zeleným i jiným barevným dobrotám ve sklenici. Překonáte nástrahy páteční noci?
 ![image](https://github.com/user-attachments/assets/59b600aa-d03f-4e9e-9e1f-76ffdfcafe3c)
 
 
