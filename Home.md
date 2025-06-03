@@ -1,7 +1,7 @@
 # BeerRunner
 
 ## Úvodem
-Vítám vás na wiki své semestrální práce předmětu KAJ. Je jí Single Page Aplikace - hra BeerRunner. V ní má hráč úkol nejtěžší - odmítnou přátele a "neposlat tam ještě jedno orosený" ani "barevný zázrak do druhé nohy na cestu". Cílem vydat se na cestu a mířit domů. Jak daleko dojdete?
+Vítám vás na wiki své semestrální práce předmětu KAJ. Je jí Single Page Aplikace - hra BeerRunner. V ní má hráč úkol nejtěžší - odolat nabídkám přátel na "ještě jedno orosený" a "barevný zázrak do druhé nohy na cestu". Cílem je vydat se na cestu a mířit domů. Překonáte nástrahy páteční noci?
 
 Hlavní upozornění - Repo obsahuje složky pro prohlédnutí stránky na [https://mikamar-4.github.io/](https://mikamar-4.github.io/) i zazipovaný projekt pro lokální otevření na LiveServeru ve VS Code.
 
