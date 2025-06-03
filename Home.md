@@ -3,17 +3,17 @@
 ## Úvodem
 Vítám vás na wiki své semestrální práce předmětu KAJ. Je jí Single Page Aplikace - hra BeerRunner. V ní má hráč úkol nejtěžší - odolat nabídkám přátel na "ještě jedno orosený" a "do druhé nohy na cestu". Cílem je vydat se na cestu domů a vyhnout se všem pivsonům, zeleným i jiným barevným dobrotám ve sklenici. Překonáte nástrahy páteční noci?
 
-![image](https://github.com/user-attachments/assets/59b600aa-d03f-4e9e-9e1f-76ffdfcafe3c)
+![image](https://github.com/user-attachments/assets/e65584c9-5d8b-459f-b114-39409f2d6d85)
 
 
 Hlavní upozornění - Repo obsahuje složky pro prohlédnutí stránky na [https://mikamar-4.github.io/](https://mikamar-4.github.io/) i zazipovaný projekt pro lokální otevření na LiveServeru ve VS Code.
 
 ## Hra
 Nepřihlášený uživatel může prohlížet login page, stránku s tabulkou výsledků a stránku s popisem ovládání. Pro hru je nutné se přihlásit. Přihlášení dubluje i jako registrace (jméno i heslo musí mít min 3 znaky, jméno navíc max 20 znaků). Pokud chcete vyzkoušet režim editace tabulky výsledků (mazat záznamy), je třeba přihlásit se administrátorským účtem (jm.: admin, h: admin).
-![image](https://github.com/user-attachments/assets/da924501-5704-4397-8769-2802571a6f74)
+![image](https://github.com/user-attachments/assets/4c28344f-2817-4141-bd0f-e27f9d85b132)
 
 
-![image](https://github.com/user-attachments/assets/c9000f84-b3dd-479f-8895-fbce2eb548a3)
+![image](https://github.com/user-attachments/assets/7c008474-e5dc-42d2-a6b3-adf70e9c5f7a)
 
 ### Ovládání hry a aplikace
 Hra samotná se ovládá pomocí mezerníku (skok). Dále je možné využít klávesy ESC/P ( = pauza ve hře), M ( = toggle na hudbu ), R ( = restart hry ). Další ovládání aplikace je skrze menu a tlačítka (některá dublují funkci kláves - button Hudba = M, Restart = R).
