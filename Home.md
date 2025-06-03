@@ -5,6 +5,11 @@ Vítám vás na wiki své semestrální práce předmětu KAJ. Je jí Single Pag
 
 Hlavní upozornění - Repo obsahuje složky pro prohlédnutí stránky na [https://mikamar-4.github.io/](https://mikamar-4.github.io/) i zazipovaný projekt pro lokální otevření na LiveServeru ve VS Code.
 
+### Hra
+Nepřihlášený uživatel může prohlížet login page, stránku s tabulkou výsledků a stránku s popisem ovládání. Pro hru je nutné se přihlásit. Přihlášení dubluje i jako registrace (jméno i heslo musí mít min 3 znaky, jméno navíc max 20 znaků). Pokud chcete vyzkoušet režim editace tabulky výsledků (mazat záznamy), je třeba přihlásit se administrátorským účtem (jm.: admin, h: admin).
+
+Hra samotná se ovládá pomocí mezerníku (skok). Dále je možné využít klávesy ESC/P ( = pauza ve hře), M ( = toggle na hudbu ), R ( = restart hry ). Další ovládání aplikace je skrze menu a tlačítka (některá dublují funkci kláves - button Hudba = M, Restart = R).
+
 ## Kritéria hodnocení
 
 Je možné (a docela pravděpodobné), že jsem do tabulky níže nevypsal všechny případy užití daného bodu, ale pro přehlednost a alespoň ukázku pokrytí vypisuji některá místa, kde je možné splnění bodu zkontrolovat.
